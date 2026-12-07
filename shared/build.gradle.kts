@@ -46,6 +46,13 @@ kotlin {
             implementation(libs.compose.uiTooling)
         }
         commonMain.dependencies {
+            implementation(project(":domain"))
+            implementation(project(":data"))
+            implementation(project(":core:ui"))
+            implementation(project(":feature:auth"))
+            implementation(project(":feature:expense"))
+            implementation(project(":feature:approval"))
+            implementation(project(":feature:summary"))
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
             implementation(libs.compose.material3)

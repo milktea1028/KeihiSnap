@@ -29,3 +29,11 @@ dependencyResolutionManagement {
 
 include(":androidApp")
 include(":shared")
+include(":domain")
+include(":data")
+include(":core:ui")
+include(":core:testing")
+include(":feature:auth")
+include(":feature:expense")
+include(":feature:approval")
+include(":feature:summary")
